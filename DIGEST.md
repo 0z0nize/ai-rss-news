@@ -2,6 +2,21 @@
 
 Автоматически обновляемая подборка статей по ML / NLP / Data Science.
 
+## Обновление 2026-12-11 02:05 UTC
+
+- [The Open Data Behind Nemotron Models](https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models) — Hugging Face - Blog
+- [Training the next Olmo with Google Cloud TPUs](https://huggingface.co/blog/allenai/google-cloud-neurips) — Hugging Face - Blog
+- [QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU](https://huggingface.co/blog/qvac/transcribepsy2) — Hugging Face - Blog
+- [Phonon TTS now speaks 15 languages](https://huggingface.co/blog/phonon-15-languages) — Hugging Face - Blog
+- [Accelerating Color’s beta development with open models](https://huggingface.co/blog/color-speech) — Hugging Face - Blog
+- [Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations](https://huggingface.co/blog/evaleval-eu-ai-office) — Hugging Face - Blog
+- [Post-quantum SSH on the Hub](https://huggingface.co/blog/ssh-post-quantum) — Hugging Face - Blog
+- [Harness Adapters for All, Now!](https://huggingface.co/blog/harness-adapters-for-all) — Hugging Face - Blog
+- [Ash: a leading Physical AI model built for the edge](https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model) — Hugging Face - Blog
+- [EVA-Bench Goes Multilingual: What English Scores Don't Tell You](https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual) — Hugging Face - Blog
+- [Voice Code Bench joins the Open ASR Leaderboard](https://huggingface.co/blog/voice-code-bench) — Hugging Face - Blog
+- [Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon](https://huggingface.co/blog/ggml-org/llamacpp-amd-bench) — Hugging Face - Blog
+
 ## Обновление 2026-12-09 23:43 UTC
 
 - [What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)](https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx) — Hugging Face - Blog
