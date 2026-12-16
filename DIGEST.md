@@ -2,6 +2,21 @@
 
 Автоматически обновляемая подборка статей по ML / NLP / Data Science.
 
+## Обновление 2026-12-16 19:11 UTC
+
+- [Hugging Face Memo Series](https://huggingface.co/blog/huggingface/hugging-face-memo-series-security) — Hugging Face - Blog
+- [tokenizers v1.0.0: Faster. Correct. Everywhere.](https://huggingface.co/blog/tokenizers-v1-release) — Hugging Face - Blog
+- [NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs](https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model) — Hugging Face - Blog
+- [Training the next Olmo with Google Cloud TPUs](https://huggingface.co/blog/allenai/google-cloud-neurips) — Hugging Face - Blog
+- [Post-quantum SSH on the Hub](https://huggingface.co/blog/ssh-post-quantum) — Hugging Face - Blog
+- [Welcome Qwen 4: Cutting-edge intelligence on-device](https://huggingface.co/blog/qwen4) — Hugging Face - Blog
+- [State of Open Source on Hugging Face: Fall 2026](https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026) — Hugging Face - Blog
+- [Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion](https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models) — Hugging Face - Blog
+- [Edge AI in wonderland](https://huggingface.co/blog/Arm/edge-ai-in-wonderland) — Hugging Face - Blog
+- [Evaluating agents entirely on the Hub](https://huggingface.co/blog/agent-evals-on-the-hub) — Hugging Face - Blog
+- [Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon](https://huggingface.co/blog/ggml-org/llamacpp-amd-bench) — Hugging Face - Blog
+- [DaisyRose-27B: Pushing the Frontier of Post-Training Efficiency](https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin) — Hugging Face - Blog
+
 ## Обновление 2026-12-16 03:58 UTC
 
 - [NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs](https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model) — Hugging Face - Blog
