@@ -2,6 +2,21 @@
 
 Автоматически обновляемая подборка статей по ML / NLP / Data Science.
 
+## Обновление 2026-12-21 18:17 UTC
+
+- [Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters](https://huggingface.co/blog/LiquidAI/lfm3-dflash2) — Hugging Face - Blog
+- [From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano](https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck) — Hugging Face - Blog
+- [TriAD: A Tri-Mode Autoregressive-Diffusion Language Model](https://arxiv.org/abs/2612.29567) — cs.CL updates on arXiv.org
+- [LLMs Judge You Harshly When You Speak Figuratively](https://arxiv.org/abs/2612.29571) — cs.CL updates on arXiv.org
+- [Rethinking Item Response Theory for LLM Evaluation with Item-Marginalized Maximum Likelihood](https://arxiv.org/abs/2612.29610) — cs.CL updates on arXiv.org
+- [Zero-LLM Cross-Lingual Graph-Constrained MCP Dispatch: Non-Bijective Statutory Chaining, Split-Conformal Abstention, and the Linear-Readout Expressivity Dichotomy](https://arxiv.org/abs/2612.29724) — cs.CL updates on arXiv.org
+- [Physics Checks Expose, but Forced Repair Fabricates: Auditing LLM Extraction of Perovskite Solar Cell Data with a Deterministic Provenance Gate](https://arxiv.org/abs/2612.29853) — cs.CL updates on arXiv.org
+- [Thinking Fast When You Have No Time: Training Reasoning LLMs Under Time Constraints](https://arxiv.org/abs/2612.29871) — cs.CL updates on arXiv.org
+- [Evaluating Tranquillitatis in Omega-1B: Whole-Book Prediction and Exact Recall with 2 KiB of State per Stream](https://arxiv.org/abs/2612.29956) — cs.CL updates on arXiv.org
+- [KNIT: Recovering the Passage That Top-k Truncation Cuts](https://arxiv.org/abs/2612.30020) — cs.CL updates on arXiv.org
+- [How Well Can LLMs Translate Emergency Warnings? An Evaluation of Translation Quality Using Human Error Annotations](https://arxiv.org/abs/2612.30044) — cs.CL updates on arXiv.org
+- [When Does Reranking Resolve Conflicts in Conversational Memory?](https://arxiv.org/abs/2612.30091) — cs.CL updates on arXiv.org
+
 ## Обновление 2026-12-20 14:54 UTC
 
 - [What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)](https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx) — Hugging Face - Blog
