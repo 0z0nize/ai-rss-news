@@ -2,6 +2,21 @@
 
 Автоматически обновляемая подборка статей по ML / NLP / Data Science.
 
+## Обновление 2026-12-29 16:50 UTC
+
+- [Accent Bias in Automatic Speech Recognition for South and Southeast Asian English Speakers](https://arxiv.org/abs/2612.41478) — cs.CL updates on arXiv.org
+- [Compositional Gender Associations in Language Models](https://arxiv.org/abs/2612.41493) — cs.CL updates on arXiv.org
+- [AutoResearch-SQL: Evaluating LLM Agents for Text-to-SQL Model Improvement](https://arxiv.org/abs/2612.41495) — cs.CL updates on arXiv.org
+- [Learned Rhythmic Transport for Compact Persian Poetic Meter Recognition](https://arxiv.org/abs/2612.41526) — cs.CL updates on arXiv.org
+- [TurkicLex: A Lexical Knowledge Graph for the Turkic Languages](https://arxiv.org/abs/2612.41561) — cs.CL updates on arXiv.org
+- [Predicting Annotators' Offensive Judgments Using Moral Profiles, Demographic, and In-Context Exemplars](https://arxiv.org/abs/2612.41598) — cs.CL updates on arXiv.org
+- [TAMD: Training-free Token-level Adaptive Max-min Decoding for Multiple Objectives](https://arxiv.org/abs/2612.41622) — cs.CL updates on arXiv.org
+- [When and Why Gating Helps Attention](https://arxiv.org/abs/2612.41667) — cs.CL updates on arXiv.org
+- [Solo or Spawn: Do Coding Agents Delegate When It Pays Off?](https://arxiv.org/abs/2612.41716) — cs.CL updates on arXiv.org
+- [Towards Optimal Quality-Speed Trade-off: The Spectral Geometry of Parallel Decoding in Masked Diffusion Language Models](https://arxiv.org/abs/2612.41789) — cs.CL updates on arXiv.org
+- [Will It Flip? Single-Run Detection of Answer Flips in Greedy LLM Inference](https://arxiv.org/abs/2612.41823) — cs.CL updates on arXiv.org
+- [JSocialFact2: A Japanese Benchmark for Evaluating LLM Responses to Misinformation Using Real-World Social Media](https://arxiv.org/abs/2612.41841) — cs.CL updates on arXiv.org
+
 ## Обновление 2026-12-27 15:45 UTC
 
 - [From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano](https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck) — Hugging Face - Blog
