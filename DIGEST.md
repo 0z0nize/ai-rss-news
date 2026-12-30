@@ -2,6 +2,21 @@
 
 Автоматически обновляемая подборка статей по ML / NLP / Data Science.
 
+## Обновление 2026-12-30 17:42 UTC
+
+- [Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters](https://huggingface.co/blog/LiquidAI/lfm3-dflash2) — Hugging Face - Blog
+- [SmolSwarm: learning to collaborate through self-distillation](https://huggingface.co/blog/smolswarm) — Hugging Face - Blog
+- [tokenizers v1.0.0: Faster. Correct. Everywhere.](https://huggingface.co/blog/tokenizers-v1-release) — Hugging Face - Blog
+- [Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation](https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm) — Hugging Face - Blog
+- [Building Robust and Domain-Adapted Tabular Foundation Models](https://huggingface.co/blog/ibm-research/rad-tfm) — Hugging Face - Blog
+- [Introducing Diffusers.js: local image, video and music generation in your browser](https://huggingface.co/blog/diffusersjs) — Hugging Face - Blog
+- [QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU](https://huggingface.co/blog/qvac/transcribepsy2) — Hugging Face - Blog
+- [Phonon TTS now speaks 15 languages](https://huggingface.co/blog/phonon-15-languages) — Hugging Face - Blog
+- [Post-quantum SSH on the Hub](https://huggingface.co/blog/ssh-post-quantum) — Hugging Face - Blog
+- [Harness Adapters for All, Now!](https://huggingface.co/blog/harness-adapters-for-all) — Hugging Face - Blog
+- [Welcome Qwen 4: Cutting-edge intelligence on-device](https://huggingface.co/blog/qwen4) — Hugging Face - Blog
+- [Voice Code Bench joins the Open ASR Leaderboard](https://huggingface.co/blog/voice-code-bench) — Hugging Face - Blog
+
 ## Обновление 2026-12-29 16:50 UTC
 
 - [Accent Bias in Automatic Speech Recognition for South and Southeast Asian English Speakers](https://arxiv.org/abs/2612.41478) — cs.CL updates on arXiv.org
